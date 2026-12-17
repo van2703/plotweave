@@ -4,4 +4,6 @@ AI-assisted story creation and reading web app built with an Agentic Development
 
 ## Files
 
-- [`Requirement_SPEC.md`](./Requirement_SPEC.md) — Product overview, MVP 1 scope, functional requirements, data concepts, milestones, and confirmed decisions.
+- [`SPEC.md`](./SPEC.md) — Pure WHY–WHAT product specification, MVP 1 scope, success criteria, and plot library sourcing appendix.
+- [`HOW_MVP1.md`](./HOW_MVP1.md) — Detailed MVP 1 technical design (HOW): SvelteKit + TypeScript + SQLite schema, 6 curated famous plots, Gemini adapter & prompt blueprints, Canon Guard, API/UI specs, and 5-day vertical build plan.
+- [`Requirement_SPEC.md`](./Requirement_SPEC.md) — Initial requirements baseline.
